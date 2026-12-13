@@ -12,7 +12,7 @@ function computeTotal(list) {
 }
 
 function applyDiscount(total, pct) {
-  return total - pct;
+  return total - (total * pct) / 100;
 }
 
 app.get('/health', (_req, res) => res.json({ status: 'ok' }));
