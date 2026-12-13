@@ -8,7 +8,7 @@ app.use(express.json());
 const items = [{ id: 1, name: 'Café', price: 10 }, { id: 2, name: 'Thé', price: 6 }];
 
 function computeTotal(list) {
-  return list.reduce((sum, item) => sum + item.price * (item.qty ?? 1), 0);
+  return list.reduce((sum, item) => sum + item.price, 0);
 }
 
 function applyDiscount(total, pct) {
